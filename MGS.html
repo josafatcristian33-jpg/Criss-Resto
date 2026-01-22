@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>ORDER WEB</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background:#f2f2f2;
+            padding:20px;
+        }
+
+        .box{
+            max-width:600px;
+            margin:auto;
+            background:white;
+            padding:20px;
+            border-radius:15px;
+        }
+
+        h1{
+            text-align:center;
+        }
+
+        label{
+            font-weight:bold;
+        }
+
+        input, textarea, select{
+            width:100%;
+            padding:8px;
+            margin-top:5px;
+            margin-bottom:15px;
+            border-radius:8px;
+            border:1px solid #ccc;
+        }
+
+        button{
+            width:100%;
+            padding:10px;
+            background:#27ae60;
+            color:white;
+            border:none;
+            border-radius:10px;
+            font-weight:bold;
+            cursor:pointer;
+        }
+
+        button:hover{
+            background:#219150;
+        }
+
+        .back{
+            display:block;
+            text-align:center;
+            margin-top:15px;
+        }
+
+        .payment{
+            border:1px solid #ddd;
+            padding:15px;
+            border-radius:10px;
+            margin-bottom:15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="box">
+
+<h1>📝 DATA ORDER PESANAN</h1>
+<p>Silakan isi data pemesanan dengan benar.</p>
+
+<h3>👤 Data Pemesan</h3>
+
+<label>Nama</label>
+<input type="text" placeholder="Masukkan nama">
+
+<label>No WhatsApp</label>
+<input type="text" placeholder="08xxxxxxxxxx">
+
+<label>Alamat</label>
+<textarea placeholder="Masukkan alamat lengkap"></textarea>
+
+<h3>🍽️ Detail Pesanan</h3>
+<p>Menu : <b>MIE GORENG SPESIAL</b></p>
+<p>Harga : <b>Rp 15.000</b></p>
+
+<label>Jumlah</label>
+<input type="number" value="1" min="1">
+
+<h3>💳 Metode Pembayaran</h3>
+
+<div class="payment">
+    <label>
+        <input type="radio" name="pay"> 💵 COD (Bayar di Tempat)
+    </label>
+    <p>Bayar langsung ke kurir saat pesanan sampai.</p>
+</div>
+
+<div class="payment">
+    <label>
+        <input type="radio" name="pay"> 🏦 Transfer Bank
+    </label>
+    <p>
+        BCA : 1234567890 <br>
+        a/n CRISSss Restaurant
+    </p>
+</div>
+
+<div class="payment">
+    <label>
+        <input type="radio" name="pay"> 📱 E-Wallet
+    </label>
+    <p>
+        DANA / OVO / GOPAY <br>
+        08xxxxxxxxxx
+    </p>
+</div>
+
+<button onclick="alert('Pesanan berhasil dikirim!')">
+    PESAN SEKARANG
+</button>
+<a href="https://docs.google.com/forms/d/e/1FAIpQLSd2F4Kg0zMHZdxtw_coh6HFdk2qeZJJnmBOusisVjaDvcj7Cw/viewform?usp=publish-editor" target="_blank">
+    <button>KIRIM RATING & TANGGAPAN</button>
+<a class="back" href="index.html">⬅ Kembali ke Menu</a>
+
+</div>
+
+</body>
+</html>

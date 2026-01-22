@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>CRISSss Restaurant</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+
+        .menu {
+            background-color: #000;
+            padding: 12px;
+            text-align: center;
+        }
+
+        .menu a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .menu a:hover {
+            color: yellow;
+        }
+
+        #cart {
+            position: fixed;
+            top: 15px;
+            right: 20px;
+            background: yellow;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-weight: bold;
+        }
+
+        .konten {
+            margin: 30px auto;
+            max-width: 900px;
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            border: 1px solid #ddd;
+            border-radius: 12px;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .card img {
+            width: 100%;
+            height: 140px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .card h3 {
+            margin: 10px 0 5px;
+        }
+
+        .card p {
+            margin: 5px 0;
+            font-weight: bold;
+        }
+
+        .card button {
+            background-color: #27ae60;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .card button:hover {
+            background-color: #219150;
+        }
+
+        .judul {
+            background: #ffd700;
+            padding: 10px;
+            border-radius: 10px;
+            text-align: center;
+            font-size: 22px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div id="cart">🛒 Keranjang (0)</div>
+
+<div class="menu">
+    <a onclick="tampil('MENU')">MENU</a>
+    <a onclick="tampil('PRICE')">KEUANGAN</a>
+    <a onclick="tampil('kontak')">KONTAK</a>
+</div>
+
+<div class="konten" id="hasil">
+    <div class="judul">🍽️ Selamat Datang</div>
+    <p style="text-align:center;">Welcome to <b>CRISSss Restaurant</b></p>
+</div>
+
+<script>
+    function tampil(menu) {
+
+        if (menu === 'MENU') {
+document.getElementById("hasil").innerHTML = `
+
+<h2 class="judul">📋 Menu Makanan</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="download.jpg">
+<h3>Ayam Penyet Special</h3>
+<p>Rp 25.000</p>
+<button onclick="window.location.href='APS.html'">Pesan</button>
+</div>
+
+<div class="card">
+<img src="download (1).jpg">
+<h3>Mie Goreng Special</h3>
+<p>Rp 15.000</p>
+<button onclick="window.location.href='MGS.html'">Pesan</button>
+</div>
+
+<div class="card">
+<img src="download (2).jpg">
+<h3>Ramen</h3>
+<p>Rp 20.000</p>
+<button onclick="window.location.href='RMN.html'">Pesan</button>
+</div>
+
+<div class="card">
+<img src="download (3).jpg">
+<h3>Nasi Goreng Wagyu</h3>
+<p>Rp 60.000</p>
+<button onclick="window.location.href='NGDW.html'">Pesan</button>
+</div>
+
+<div class="card">
+<img src="download (4).jpg">
+<h3>Wagyu A5</h3>
+<p>Rp 500.000</p>
+<button onclick="window.location.href='WGA5.html'">Pesan</button>
+</div>
+
+<div class="card">
+<img src="download (5).jpg">
+<h3>Jus Durian</h3>
+<p>Rp 10.000</p>
+<button onclick="window.location.href='JD.html'">Pesan</button>
+</div>
+
+<div class="card">
+<img src="download (6).jpg">
+<h3>Jus Alpukat</h3>
+<p>Rp 10.000</p>
+<button onclick="window.location.href='JAP.html'">Pesan</button>
+</div>
+
+<div class="card">
+<img src="download (7).jpg">
+<h3>Jus Apple</h3>
+<p>Rp 10.000</p>
+<button onclick="window.location.href='JA.html'">Pesan</button>
+</div>
+
+<div class="card">
+<img src="download (8).jpg">
+<h3>Jus Mango</h3>
+<p>Rp 10.000</p>
+<button onclick="window.location.href='JM.html'">Pesan</button>
+</div>
+
+<div class="card">
+<img src="download (9).jpg">
+<h3>Jus Banana</h3>
+<p>Rp 10.000</p>
+<button onclick="window.location.href='JB.html'">Pesan</button>
+</div>
+
+</div>
+`;
+}
+
+
+        else if (menu === 'PRICE') {
+            document.getElementById("hasil").innerHTML = `
+            <div class="judul">💰 Keuangan</div>
+            <p>Modal Usaha : <b>1,41 M</b></p>
+            <p>Membeli Lahan : 300 JT</p>
+            <p>Bangun Resto : 500 JT</p>
+            <p>Bahan Makanan : 380 JT</p>
+            <p>Alat & Perlengkapan : 230 JT</p>
+            `;
+        }
+
+        else if (menu === 'kontak') {
+            document.getElementById("hasil").innerHTML = `
+            <div class="judul">📞 Kontak</div>
+            <p>Email : <b>JOSAFATCRISTIAN@gmail.com</b></p>
+            <p>Promo Diskon 50%</p>
+            `;
+        }
+    }
+</script>
+
+</body>
+</html>
